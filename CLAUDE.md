@@ -6,4 +6,4 @@ Before executing any command:
 - Say WHY, not just WHAT
 - Then proceed with the action
 
-Always prefer clear reasoning before action.kubectl
+Always prefer clear reasoning before action.
